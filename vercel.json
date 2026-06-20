@@ -1,0 +1,6 @@
+{
+  "buildCommand": "cd dostt-circle && npm install && npm run build",
+  "outputDirectory": "dostt-circle/build",
+  "installCommand": "echo skip",
+  "framework": null
+}
